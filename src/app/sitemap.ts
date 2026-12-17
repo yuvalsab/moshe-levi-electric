@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://moshe-levi-electric.co.il";
+  const baseUrl = "https://moshelevielectric.co.il";
 
   return [
     {
