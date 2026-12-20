@@ -33,7 +33,7 @@ export default function KrayotPage() {
 
           <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-700">
             משה לוי חשמל מעניק שירותי חשמל לבית ולעסק באזור הקריות,
-            עם שירות בקריית אתא, קריית ביאליק, קריית מוצקין וקריית ים.
+         עם שירות בקריית אתא,קריית חיים, קריית שמואל, קריית ביאליק, קריית מוצקיןוקריית ים.
           </p>
         </section>
 
@@ -69,6 +69,8 @@ export default function KrayotPage() {
               "קריית ביאליק",
               "קריית מוצקין",
               "קריית ים",
+              "קריית חיים",
+              "קריית שמואל",
             ].map((city) => (
               <div
                 key={city}
